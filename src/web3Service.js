@@ -6,7 +6,7 @@ const Web3 = require("web3");
 let sigUtil = require("eth-sig-util");
 
 const contractAddress = "0xe835767Ce965fc8A7D128F2fAc3CdD381587BBe4";   // Please add your deployed contract address here
-const biconomyAPIKey = 'yhgD9_k2A.a88e1bb4-056c-4bb0-ac52-5d917ce8c7bc';  // add your api  key from the dashboard
+const biconomyAPIKey = process.env.REACT_APP_BICONOMY_API_KEY;  // add your api  key from the dashboard
 
 const parentChainId = '3'; // chain id of the network tx is signed on
 const maticProvider = 'https://testnetv3.matic.network'
